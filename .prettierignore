@@ -1,0 +1,7 @@
+# Ignore build artifacts and dependencies
+node_modules/
+extension.js
+schemas/
+
+# Format everything in src
+!src/**

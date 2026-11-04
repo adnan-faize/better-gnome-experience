@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.paneltweaks" path="/org/gnome/shell/extensions/paneltweaks/">
+    <key name="clock-position" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>"right"</default>
+      <summary>Clock Position</summary>
+      <description>Where to place the top panel clock.</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,28 @@
+{
+  "name": "better-gnome-experience",
+  "version": "1.0.0",
+  "description": "Gnome extension that help me tweak and make it easier to work on gnome.",
+  "main": "index.js",
+  "scripts": {
+    "build": "node esbuild.js",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adnan-faize/better-gnome-experience.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adnan-faize/better-gnome-experience/issues"
+  },
+  "homepage": "https://github.com/adnan-faize/better-gnome-experience#readme",
+  "devDependencies": {
+    "prettier": "^3.9.10",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}
