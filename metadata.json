@@ -1,8 +1,7 @@
 {
+  "uuid": "better-gnome-experience@adnigmaer",
   "name": "Better Gnome Experience",
-  "description": "A gnome extension of my liking",
-  "uuid": "better-gnome-experience@adnan-faize.github.com",
+  "description": "",
   "shell-version": ["51"],
-  "settings-schema": "org.gnome.shell.extensions.paneltweaks",
-  "url": ""
+  "settings-schema": "org.gnome.shell.extensions.better-gnome-experience"
 }

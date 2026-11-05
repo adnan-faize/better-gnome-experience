@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+    
+
+
+
+
+
+  <enum id="org.gnome.shell.extensions.better-gnome-experience.Position">
+    <value value="0" nick="center"/>
+    <value value="1" nick="left"/>
+    <value value="2" nick="right"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.better-gnome-experience" path="/org/gnome/shell/extensions/better-gnome-experience/">
+    <key name="better-gnome-experience" enum="org.gnome.shell.extensions.better-gnome-experience.Position">
+      <default>'center'</default>
+      <summary>Clock Position</summary>
+      <description>Position of the clock on the top panel (center, left, or right).</description>
+    </key>
+  </schema>
+</schemalist>
